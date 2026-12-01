@@ -1,8 +1,8 @@
 ---
-// Renamed to /stare-demo on 2026-05-21. This stub preserves any external
-// bookmarks pointing at the old URL — meta refresh + canonical to the new
-// path. Set noindex so the rename is clean from a search-engine POV.
-const newURL = "https://www.whatifnow.ie/stare-demo/";
+// Stare has been retired as a product (2026-12). This stub keeps old links
+// and bookmarks working: meta refresh + canonical to /solutions/, noindex so
+// search engines drop the old URL.
+const newURL = "https://www.whatifnow.ie/solutions/";
 ---
 
 <!doctype html>
@@ -11,7 +11,7 @@ const newURL = "https://www.whatifnow.ie/stare-demo/";
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="robots" content="noindex, nofollow" />
-    <title>Moved → Stare Demo | What If Now</title>
+    <title>Moved | What If Now</title>
     <link rel="canonical" href={newURL} />
     <meta http-equiv="refresh" content={`0; url=${newURL}`} />
     <style>
@@ -20,6 +20,6 @@ const newURL = "https://www.whatifnow.ie/stare-demo/";
     </style>
   </head>
   <body>
-    <p>This page moved. If you aren't redirected, <a href={newURL}>go to the Stare demo</a>.</p>
+    <p>This page has moved. If you aren't redirected, <a href={newURL}>see our products</a>.</p>
   </body>
 </html>
