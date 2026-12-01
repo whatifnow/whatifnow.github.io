@@ -1,6 +1,7 @@
 ---
 // "What we've built": homepage proof strip.
-// ReplyPack (live, flagship) leads full width with the primary CTA.
+// ReplyPack (live, flagship) leads full width with the primary CTA, styled as
+// a ReplyPack-branded tile (see brand notes on the card).
 // Right To Stay follows as our free offering.
 // Mock UIs are self-contained CSS representations of the live products.
 // Held-Square palette (#1a2744 / #e8554a / #fbfaf7) is allowed INSIDE the
@@ -18,79 +19,85 @@
       </p>
     </div>
 
-    <!-- ReplyPack: flagship, live -->
-    <article id="replypack" data-sticky-hide class="bg-navy rounded-2xl border border-navy-light/40 overflow-hidden shadow-xl">
+    <!-- ReplyPack: flagship, live.
+         Branded product tile inside a WIN page: ReplyPack charcoal, official
+         on-dark logo, square corners (ReplyPack rule). ReplyPack colours stay
+         inside this card only. Never use black #111412 or purple here: in the
+         product those mean "redacted" and "unruled AI proposal". -->
+    <article id="replypack" data-sticky-hide class="bg-[#222A33] overflow-hidden shadow-xl">
       <div class="p-8 md:p-12 grid lg:grid-cols-[1.1fr_1fr] gap-10 items-center">
         <div>
-          <div class="flex items-center gap-3 mb-5 flex-wrap">
-            <span class="text-xs font-ui font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-teal text-navy">Live now</span>
-            <span class="text-xs font-ui font-bold uppercase tracking-wider text-slate-light">Our flagship product</span>
-          </div>
-          <h3 class="text-4xl md:text-5xl font-bold font-serif text-white mb-2">ReplyPack</h3>
-          <p class="text-sm font-ui text-slate-light mb-5">(replypack.com) by <span class="font-bold tracking-tight text-white">what <span class="text-teal">if</span> now</span></p>
+          <p class="flex items-center gap-3 mb-6 flex-wrap font-mono text-[11px] uppercase tracking-widest">
+            <span class="px-2.5 py-1 bg-[#2EC4B6] text-[#222A33] font-bold">Live now</span>
+            <span class="text-[#C9CFCA]">Our flagship product</span>
+          </p>
+          <h3 class="mb-3">
+            <img src="/brand/replypack/replypack-logo-on-dark.svg" alt="ReplyPack" width="230" height="48" class="block h-10 md:h-12 w-auto" />
+          </h3>
+          <p class="text-sm font-ui text-[#C9CFCA] mb-6">replypack.com, by <span class="font-bold tracking-tight text-white">what <span class="text-[#2EC4B6]">if</span> now</span></p>
           <p class="text-xl text-white leading-relaxed mb-4">
             Data Subject Access Requests, answered properly and on time.
           </p>
-          <p class="text-slate-light leading-relaxed mb-6">
+          <p class="text-[#C9CFCA] leading-relaxed mb-6">
             When someone asks for a copy of their personal data, a one-month clock starts. ReplyPack does the heavy lifting: AI proposes the redactions, your team reviews and decides every one, and the deadline clock, response letter and audit trail come built in. Made for DPO consultancies and SMEs, in Ireland first and across the EU next.
           </p>
           <ul class="flex flex-wrap gap-x-6 gap-y-2 mb-8">
-            <li class="flex items-center gap-2 text-sm font-ui font-bold text-white"><span class="text-teal" aria-hidden="true">✓</span> EU hosted</li>
-            <li class="flex items-center gap-2 text-sm font-ui font-bold text-white"><span class="text-teal" aria-hidden="true">✓</span> No training on your data</li>
-            <li class="flex items-center gap-2 text-sm font-ui font-bold text-white"><span class="text-teal" aria-hidden="true">✓</span> No data retention</li>
+            <li class="flex items-center gap-2 text-sm font-ui font-bold text-white"><span class="text-[#2EC4B6]" aria-hidden="true">✓</span> EU hosted</li>
+            <li class="flex items-center gap-2 text-sm font-ui font-bold text-white"><span class="text-[#2EC4B6]" aria-hidden="true">✓</span> No training on your data</li>
+            <li class="flex items-center gap-2 text-sm font-ui font-bold text-white"><span class="text-[#2EC4B6]" aria-hidden="true">✓</span> No data retention</li>
           </ul>
           <div class="flex flex-wrap gap-3">
             <a
               href="https://calendly.com/paul-whatifnow"
               target="_blank"
               rel="noopener noreferrer"
-              class="inline-flex items-center gap-2 bg-teal text-navy font-ui font-bold px-6 py-3 rounded-full hover:bg-white transition-colors"
+              class="inline-flex items-center gap-2 bg-[#2EC4B6] text-[#222A33] font-ui font-bold px-6 py-3 hover:bg-white transition-colors"
             >
               Book a walkthrough
               <span aria-hidden="true">→</span>
             </a>
             <a
               href="mailto:paul@whatifnow.ie?subject=ReplyPack"
-              class="inline-flex items-center gap-2 border border-white/30 text-white font-ui font-bold px-6 py-3 rounded-full hover:bg-white hover:text-navy transition-colors"
+              class="inline-flex items-center gap-2 border border-[#C9CFCA]/50 text-white font-ui font-bold px-6 py-3 hover:bg-white hover:text-[#222A33] transition-colors"
             >
               Email paul@whatifnow.ie
             </a>
           </div>
-          <p class="mt-5 text-sm text-slate-light">
+          <p class="mt-5 text-sm text-[#C9CFCA]">
             <a href="https://www.replypack.com" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 hover:text-white transition-colors">Visit replypack.com</a>
             <span class="mx-2" aria-hidden="true">·</span>
             <a href="/solutions#replypack" class="underline underline-offset-4 hover:text-white transition-colors">How it works</a>
           </p>
         </div>
 
-        <!-- Mock UI: WIN palette -->
-        <div class="rounded-2xl overflow-hidden shadow-2xl border border-white/10 bg-white">
-          <div class="bg-navy-light px-5 py-3 flex items-center gap-3">
+        <!-- Mock UI: ReplyPack palette, square corners -->
+        <div class="overflow-hidden shadow-2xl border border-[#3B4650] bg-white">
+          <div class="bg-[#3B4650] px-5 py-3 flex items-center gap-3">
             <div class="flex gap-1.5">
-              <span class="w-2.5 h-2.5 rounded-full bg-white/30"></span>
-              <span class="w-2.5 h-2.5 rounded-full bg-white/30"></span>
-              <span class="w-2.5 h-2.5 rounded-full bg-white/30"></span>
+              <span class="w-2.5 h-2.5 bg-white/30"></span>
+              <span class="w-2.5 h-2.5 bg-white/30"></span>
+              <span class="w-2.5 h-2.5 bg-white/30"></span>
             </div>
             <span class="font-mono text-[11px] text-white/80 ml-2">replypack.com</span>
-            <span class="ml-auto font-mono text-[10px] text-teal">EU HOSTED</span>
+            <span class="ml-auto font-mono text-[10px] text-[#2EC4B6]">EU HOSTED</span>
           </div>
           <div class="p-5">
             <div class="flex items-center justify-between mb-3">
-              <span class="font-mono text-[11px] text-navy font-bold">DSAR-2026-014</span>
-              <span class="font-mono text-[10px] text-slate">Day 9 of 31</span>
+              <span class="font-mono text-[11px] text-[#1C2321] font-bold">DSAR-2026-014</span>
+              <span class="font-mono text-[10px] text-[#5C6360]">Day 9 of 31</span>
             </div>
-            <div class="bg-off-white rounded-lg border border-slate/15 p-3 mb-3">
-              <div class="text-[10px] font-bold uppercase tracking-wider text-slate mb-1.5">hr-grievance-email.pdf · page 3</div>
-              <p class="text-[13px] text-navy leading-relaxed">
-                I spoke with <span class="bg-navy text-navy rounded-sm px-1 select-none" aria-hidden="true">██████████</span><span class="sr-only">[redacted]</span> on Tuesday and she confirmed the meeting took place on 14 March.
+            <div class="bg-[#F6F4EF] border border-[#DDE1DC] p-3 mb-3">
+              <div class="text-[10px] font-bold uppercase tracking-wider text-[#5C6360] mb-1.5">hr-grievance-email.pdf · page 3</div>
+              <p class="text-[13px] text-[#1C2321] leading-relaxed">
+                I spoke with <span class="bg-[#222A33] text-[#222A33] px-1 select-none" aria-hidden="true">██████████</span><span class="sr-only">[redacted]</span> on Tuesday and she confirmed the meeting took place on 14 March.
               </p>
             </div>
             <div class="flex items-center gap-2 flex-wrap">
-              <span class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-teal/10 text-teal-dark">AI proposed</span>
-              <span class="font-mono text-[10px] text-slate">Third-party name</span>
+              <span class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 bg-white border border-[#C9CFCA] text-[#1A7D73]">AI proposed</span>
+              <span class="font-mono text-[10px] text-[#5C6360]">Third-party name</span>
               <span class="ml-auto flex gap-2">
-                <span class="text-[11px] font-ui font-bold px-3 py-1 rounded-full bg-navy text-white">Accept</span>
-                <span class="text-[11px] font-ui font-bold px-3 py-1 rounded-full border border-slate/30 text-slate">Reject</span>
+                <span class="text-[11px] font-ui font-bold px-3 py-1 bg-[#1A7D73] text-white">Accept</span>
+                <span class="text-[11px] font-ui font-bold px-3 py-1 border border-[#C9CFCA] text-[#3F4643]">Reject</span>
               </span>
             </div>
           </div>

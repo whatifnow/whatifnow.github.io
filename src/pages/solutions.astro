@@ -49,55 +49,59 @@ import FinalCTA from '../components/FinalCTA.astro';
     </section>
   </main>
 
-  <!-- ReplyPack deep section (flagship, live) -->
-  <section id="replypack" class="bg-navy py-20 md:py-24 px-6">
+  <!-- ReplyPack deep section (flagship, live).
+       ReplyPack-branded band inside a WIN page: charcoal, official on-dark
+       logo, square corners. No black #111412 or purple (product meanings). -->
+  <section id="replypack" class="bg-[#222A33] py-20 md:py-24 px-6">
     <div class="max-w-6xl mx-auto grid lg:grid-cols-2 gap-12 items-start">
       <div>
-        <div class="flex items-center gap-3 mb-4 flex-wrap">
-          <span class="text-xs font-ui font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-teal text-navy">Live now</span>
-          <span class="text-xs font-ui font-bold uppercase tracking-wider text-slate-light">Our flagship product</span>
-        </div>
-        <h2 class="text-5xl md:text-6xl font-bold text-white mb-2 font-serif">ReplyPack</h2>
-        <p class="text-base font-ui text-slate-light mb-2">(replypack.com) by <span class="font-bold tracking-tight text-white">what <span class="text-teal">if</span> now</span></p>
+        <p class="flex items-center gap-3 mb-6 flex-wrap font-mono text-[11px] uppercase tracking-widest">
+          <span class="px-2.5 py-1 bg-[#2EC4B6] text-[#222A33] font-bold">Live now</span>
+          <span class="text-[#C9CFCA]">Our flagship product</span>
+        </p>
+        <h2 class="mb-4">
+          <img src="/brand/replypack/replypack-logo-on-dark.svg" alt="ReplyPack" width="288" height="60" class="block h-12 md:h-[60px] w-auto" />
+        </h2>
+        <p class="text-base font-ui text-[#C9CFCA] mb-2">replypack.com, by <span class="font-bold tracking-tight text-white">what <span class="text-[#2EC4B6]">if</span> now</span></p>
         <p class="text-xl text-white italic mb-6">Data Subject Access Requests, answered properly.</p>
 
-        <p class="text-slate-light leading-relaxed mb-5">
+        <p class="text-[#C9CFCA] leading-relaxed mb-5">
           Under GDPR, anyone can ask your organisation for a copy of their personal data. Once they ask, a one-month clock starts. Answering means finding every relevant document, redacting other people's information page by page, writing a proper response letter, and keeping a record that shows you did it right.
         </p>
-        <p class="text-slate-light leading-relaxed mb-8">
+        <p class="text-[#C9CFCA] leading-relaxed mb-8">
           ReplyPack carries that load. You upload the documents. AI proposes the redactions. Your team reviews and decides every single one: nothing is redacted, or released, without a human saying so. The deadline clock, the response letter and the audit trail come as part of the job, not as extra jobs.
         </p>
 
         <ul class="grid sm:grid-cols-3 gap-3 mb-10">
-          <li class="rounded-xl border border-white/15 bg-white/5 px-4 py-3">
-            <span class="block text-teal font-ui font-bold text-sm mb-1">EU hosted</span>
-            <span class="block text-slate-light text-sm leading-snug">Your documents stay in the EU.</span>
+          <li class="border border-[#3B4650] bg-[#3B4650]/40 px-4 py-3">
+            <span class="block text-[#2EC4B6] font-ui font-bold text-sm mb-1">EU hosted</span>
+            <span class="block text-[#C9CFCA] text-sm leading-snug">Your documents stay in the EU.</span>
           </li>
-          <li class="rounded-xl border border-white/15 bg-white/5 px-4 py-3">
-            <span class="block text-teal font-ui font-bold text-sm mb-1">No training</span>
-            <span class="block text-slate-light text-sm leading-snug">Your data never trains an AI model.</span>
+          <li class="border border-[#3B4650] bg-[#3B4650]/40 px-4 py-3">
+            <span class="block text-[#2EC4B6] font-ui font-bold text-sm mb-1">No training</span>
+            <span class="block text-[#C9CFCA] text-sm leading-snug">Your data never trains an AI model.</span>
           </li>
-          <li class="rounded-xl border border-white/15 bg-white/5 px-4 py-3">
-            <span class="block text-teal font-ui font-bold text-sm mb-1">No retention</span>
-            <span class="block text-slate-light text-sm leading-snug">Nothing is kept once the job is done.</span>
+          <li class="border border-[#3B4650] bg-[#3B4650]/40 px-4 py-3">
+            <span class="block text-[#2EC4B6] font-ui font-bold text-sm mb-1">No retention</span>
+            <span class="block text-[#C9CFCA] text-sm leading-snug">Nothing is kept once the job is done.</span>
           </li>
         </ul>
 
-        <h3 class="text-sm font-ui font-bold uppercase tracking-widest text-teal mb-3">The problem it solves</h3>
-        <p class="text-slate-light leading-relaxed mb-8">
+        <h3 class="text-sm font-ui font-bold uppercase tracking-widest text-[#2EC4B6] mb-3">The problem it solves</h3>
+        <p class="text-[#C9CFCA] leading-relaxed mb-8">
           Most organisations handle a subject access request by hand: someone hunts through mailboxes and shared drives, prints everything to PDF, and squints at every page for names that aren't the requester's. It's slow, it's stressful, and it fails in both directions. Miss a redaction and you've disclosed someone else's personal data; miss the deadline and the complaint goes to the regulator. For a small team, one request can eat a week.
         </p>
 
-        <h3 class="text-sm font-ui font-bold uppercase tracking-widest text-teal mb-3">What it does</h3>
-        <ul class="space-y-3 text-slate-light leading-relaxed mb-8">
-          <li class="flex gap-3"><span class="text-teal flex-shrink-0 mt-1" aria-hidden="true">→</span><span><strong class="text-white">AI proposes, humans decide.</strong> The AI finds the personal data; your team accepts or rejects every proposal. AI-proposed and human-added redactions are labelled separately, on screen and in the export.</span></li>
-          <li class="flex gap-3"><span class="text-teal flex-shrink-0 mt-1" aria-hidden="true">→</span><span><strong class="text-white">True redaction.</strong> Redacted text is removed from the exported files, not hidden under a black box that copy-paste can lift straight off.</span></li>
-          <li class="flex gap-3"><span class="text-teal flex-shrink-0 mt-1" aria-hidden="true">→</span><span><strong class="text-white">The statutory clock, watched.</strong> Deadline tracking from the day the request lands, extensions included, with reminders before dates bite.</span></li>
-          <li class="flex gap-3"><span class="text-teal flex-shrink-0 mt-1" aria-hidden="true">→</span><span><strong class="text-white">A record you can stand over.</strong> Every decision logged, exportable as a redaction log and audit trail alongside the response bundle.</span></li>
+        <h3 class="text-sm font-ui font-bold uppercase tracking-widest text-[#2EC4B6] mb-3">What it does</h3>
+        <ul class="space-y-3 text-[#C9CFCA] leading-relaxed mb-8">
+          <li class="flex gap-3"><span class="text-[#2EC4B6] flex-shrink-0 mt-1" aria-hidden="true">→</span><span><strong class="text-white">AI proposes, humans decide.</strong> The AI finds the personal data; your team accepts or rejects every proposal. AI-proposed and human-added redactions are labelled separately, on screen and in the export.</span></li>
+          <li class="flex gap-3"><span class="text-[#2EC4B6] flex-shrink-0 mt-1" aria-hidden="true">→</span><span><strong class="text-white">True redaction.</strong> Redacted text is removed from the exported files, not hidden under a black box that copy-paste can lift straight off.</span></li>
+          <li class="flex gap-3"><span class="text-[#2EC4B6] flex-shrink-0 mt-1" aria-hidden="true">→</span><span><strong class="text-white">The statutory clock, watched.</strong> Deadline tracking from the day the request lands, extensions included, with reminders before dates bite.</span></li>
+          <li class="flex gap-3"><span class="text-[#2EC4B6] flex-shrink-0 mt-1" aria-hidden="true">→</span><span><strong class="text-white">A record you can stand over.</strong> Every decision logged, exportable as a redaction log and audit trail alongside the response bundle.</span></li>
         </ul>
 
-        <h3 class="text-sm font-ui font-bold uppercase tracking-widest text-teal mb-3">Who it's for</h3>
-        <p class="text-slate-light leading-relaxed mb-8">
+        <h3 class="text-sm font-ui font-bold uppercase tracking-widest text-[#2EC4B6] mb-3">Who it's for</h3>
+        <p class="text-[#C9CFCA] leading-relaxed mb-8">
           DPO consultancies handling requests for several clients at once, and SMEs where a request lands on top of someone's actual day job. Built in Ireland, for Irish organisations first and the rest of the EU next. If your current process is a mailbox search and a highlighter, ReplyPack is for you.
         </p>
 
@@ -106,63 +110,63 @@ import FinalCTA from '../components/FinalCTA.astro';
             href="https://calendly.com/paul-whatifnow"
             target="_blank"
             rel="noopener noreferrer"
-            class="inline-flex items-center gap-2 bg-teal text-navy font-ui font-bold px-6 py-3 rounded-full hover:bg-white transition-colors"
+            class="inline-flex items-center gap-2 bg-[#2EC4B6] text-[#222A33] font-ui font-bold px-6 py-3 hover:bg-white transition-colors"
           >
             Book a walkthrough
             <span aria-hidden="true">→</span>
           </a>
           <a
             href="mailto:paul@whatifnow.ie?subject=ReplyPack"
-            class="inline-flex items-center gap-2 border border-white/30 text-white font-ui font-bold px-6 py-3 rounded-full hover:bg-white hover:text-navy transition-colors"
+            class="inline-flex items-center gap-2 border border-[#C9CFCA]/50 text-white font-ui font-bold px-6 py-3 hover:bg-white hover:text-[#222A33] transition-colors"
           >
             Email paul@whatifnow.ie
           </a>
         </div>
-        <p class="mt-5 text-sm text-slate-light">
+        <p class="mt-5 text-sm text-[#C9CFCA]">
           <a href="https://www.replypack.com" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 hover:text-white transition-colors">Visit replypack.com</a>
         </p>
       </div>
 
       <!-- Product mock (WIN palette; representation, not a screenshot) -->
       <div class="lg:sticky lg:top-24">
-        <div class="rounded-2xl overflow-hidden shadow-2xl border border-white/10 bg-white">
-          <div class="bg-navy-light px-5 py-3 flex items-center gap-3">
+        <div class="overflow-hidden shadow-2xl border border-[#3B4650] bg-white">
+          <div class="bg-[#3B4650] px-5 py-3 flex items-center gap-3">
             <div class="flex gap-1.5">
-              <span class="w-2.5 h-2.5 rounded-full bg-white/30"></span>
-              <span class="w-2.5 h-2.5 rounded-full bg-white/30"></span>
-              <span class="w-2.5 h-2.5 rounded-full bg-white/30"></span>
+              <span class="w-2.5 h-2.5 bg-white/30"></span>
+              <span class="w-2.5 h-2.5 bg-white/30"></span>
+              <span class="w-2.5 h-2.5 bg-white/30"></span>
             </div>
             <span class="font-mono text-[11px] text-white/80 ml-2">replypack.com</span>
-            <span class="ml-auto font-mono text-[10px] text-teal">EU HOSTED</span>
+            <span class="ml-auto font-mono text-[10px] text-[#2EC4B6]">EU HOSTED</span>
           </div>
           <div class="p-6">
             <div class="flex items-center justify-between mb-4">
-              <span class="font-mono text-[11px] text-navy font-bold">DSAR-2026-014</span>
-              <span class="font-mono text-[10px] text-slate">Day 9 of 31 · due 5 Nov</span>
+              <span class="font-mono text-[11px] text-[#1C2321] font-bold">DSAR-2026-014</span>
+              <span class="font-mono text-[10px] text-[#5C6360]">Day 9 of 31 · due 5 Nov</span>
             </div>
-            <div class="bg-off-white rounded-lg border border-slate/15 p-4 mb-3">
-              <div class="text-[10px] font-bold uppercase tracking-wider text-slate mb-2">hr-grievance-email.pdf · page 3</div>
-              <p class="text-[13px] text-navy leading-relaxed">
-                I spoke with <span class="bg-navy text-navy rounded-sm px-1 select-none" aria-hidden="true">██████████</span><span class="sr-only">[redacted]</span> on Tuesday and she confirmed the meeting with
-                <span class="bg-navy text-navy rounded-sm px-1 select-none" aria-hidden="true">████████</span><span class="sr-only">[redacted]</span> took place on 14 March.
+            <div class="bg-[#F6F4EF] border border-[#DDE1DC] p-4 mb-3">
+              <div class="text-[10px] font-bold uppercase tracking-wider text-[#5C6360] mb-2">hr-grievance-email.pdf · page 3</div>
+              <p class="text-[13px] text-[#1C2321] leading-relaxed">
+                I spoke with <span class="bg-[#222A33] text-[#222A33] px-1 select-none" aria-hidden="true">██████████</span><span class="sr-only">[redacted]</span> on Tuesday and she confirmed the meeting with
+                <span class="bg-[#222A33] text-[#222A33] px-1 select-none" aria-hidden="true">████████</span><span class="sr-only">[redacted]</span> took place on 14 March.
               </p>
             </div>
-            <div class="bg-white rounded-lg border border-slate/15 p-3 mb-3">
+            <div class="bg-white border border-[#DDE1DC] p-3 mb-3">
               <div class="flex items-center gap-2 mb-2">
-                <span class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-teal/10 text-teal-dark">AI proposed</span>
-                <span class="font-mono text-[10px] text-slate">Third-party name · 2 instances</span>
+                <span class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 bg-white border border-[#C9CFCA] text-[#1A7D73]">AI proposed</span>
+                <span class="font-mono text-[10px] text-[#5C6360]">Third-party name · 2 instances</span>
               </div>
               <div class="flex gap-2">
-                <span class="text-[11px] font-ui font-bold px-3 py-1 rounded-full bg-navy text-white">Accept</span>
-                <span class="text-[11px] font-ui font-bold px-3 py-1 rounded-full border border-slate/30 text-slate">Reject</span>
+                <span class="text-[11px] font-ui font-bold px-3 py-1 bg-[#1A7D73] text-white">Accept</span>
+                <span class="text-[11px] font-ui font-bold px-3 py-1 border border-[#C9CFCA] text-[#3F4643]">Reject</span>
               </div>
             </div>
-            <div class="pt-3 border-t border-dashed border-slate/15 font-mono text-[10px] text-slate text-center tracking-wider">
+            <div class="pt-3 border-t border-dashed border-[#C9CFCA] font-mono text-[10px] text-[#5C6360] text-center tracking-wider">
               4 DOCUMENTS · 23 PROPOSED · 19 DECIDED · EVERY DECISION LOGGED
             </div>
           </div>
         </div>
-        <p class="text-xs text-slate-light text-center mt-3 font-mono">Sample interaction. SAMPLE.</p>
+        <p class="text-xs text-[#C9CFCA] text-center mt-3 font-mono">Sample interaction. SAMPLE.</p>
       </div>
     </div>
   </section>
