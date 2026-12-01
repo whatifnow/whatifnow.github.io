@@ -13,7 +13,8 @@ This is the What If Now AI Product and Services Company based in Dublin, Ireland
 - [Privacy](https://www.whatifnow.ie/privacy)
 
 ## Products
-- [righttostay.ie](https://www.righttostay.ie): free, plain-language Irish tenant-rights tool in 14 languages, grounded in 25,000+ Residential Tenancies Board (RTB) Tribunal decisions
+- [ReplyPack](https://www.replypack.com): flagship product, live now. Data Subject Access Request (DSAR) tool for DPO consultancies and SMEs. EU hosted, no training on customer data, no data retention. Ireland first, then the rest of the EU
+- [righttostay.ie](https://www.righttostay.ie): our free offering. A plain-language Irish tenant-rights tool in 14 languages, grounded in 25,000+ Residential Tenancies Board (RTB) Tribunal decisions
 
 ## More
 - [Full description for LLMs](https://www.whatifnow.ie/llms-full.txt)

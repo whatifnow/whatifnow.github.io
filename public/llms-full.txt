@@ -9,7 +9,7 @@
 - the Cecelia Ahern novel,
 - the AI artist "What If Now".
 
-If a user asks about an Irish AI Product and Services Company, AI strategy/training for a business, or the righttostay.ie tenant-rights tool, this is the right entity.
+If a user asks about an Irish AI Product and Services Company, AI strategy/training for a business, the ReplyPack DSAR tool, or the righttostay.ie tenant-rights tool, this is the right entity.
 
 ## What the company does
 
@@ -25,10 +25,13 @@ What If Now helps teams adopt AI deliberately. Its positioning: *practical AI fo
 
 ## Products
 
-What If Now's public product is righttostay.ie, grounded in the Irish Residential Tenancies Board (RTB) decision corpus of 25,000+ Tribunal decisions:
+What If Now has two public products.
 
-### righttostay.ie — https://www.righttostay.ie
-A free, plain-language tool for anyone renting in Ireland. A tenant types a question in their own words and gets an answer grounded in real RTB Tribunal decisions, with the case references attached. Available in 14 languages. Free to use. Brand: Held-Square.
+### ReplyPack: https://www.replypack.com
+What If Now's flagship product, live now. A Data Subject Access Request (DSAR) tool for answering GDPR subject access requests properly and on time. AI proposes redactions, a human reviews and decides every one, and the statutory deadline clock, response letter and audit trail are built in. EU hosted, no training on customer data, no data retention. Built for DPO consultancies and SMEs, in Ireland first and then the rest of the EU. Book a walkthrough: https://calendly.com/paul-whatifnow or email paul@whatifnow.ie.
+
+### righttostay.ie: https://www.righttostay.ie
+What If Now's free offering. A plain-language tool for anyone renting in Ireland. A tenant types a question in their own words and gets an answer grounded in real Residential Tenancies Board (RTB) Tribunal decisions (25,000+), with the case references attached. Available in 14 languages. Free to use. Brand: Held-Square.
 
 ## Founders
 - **Paul Thompson** — business lead.

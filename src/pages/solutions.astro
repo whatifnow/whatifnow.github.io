@@ -6,8 +6,8 @@ import FinalCTA from '../components/FinalCTA.astro';
 ---
 
 <Layout
-  title="Solutions | What If Now — righttostay, Stare + ReplyPack"
-  description="Two products WIN designed, built, and ships — and a third in development. righttostay: a free tenant rights tool in 14 languages, grounded in 25,000+ RTB Tribunal decisions. Stare: precedent intelligence for law firms and compliance teams. ReplyPack: GDPR subject access request responses done properly, launching Q4 2026."
+  title="Solutions | What If Now: ReplyPack and Right To Stay"
+  description="ReplyPack is our live Data Subject Access Request (DSAR) tool for DPO consultancies and SMEs: EU hosted, no training on your data, no data retention. Right To Stay is our free tenant rights tool for Ireland, in 14 languages."
 >
   <Navigation />
 
@@ -34,6 +34,7 @@ import FinalCTA from '../components/FinalCTA.astro';
     </div>
   </div>
 
+
   <main id="main-content" class="bg-off-white pt-32 pb-12 px-6">
     <!-- Page hero -->
     <section class="max-w-3xl mx-auto text-center mb-16">
@@ -42,26 +43,144 @@ import FinalCTA from '../components/FinalCTA.astro';
         The tools we've built
       </h1>
       <p class="text-slate text-lg md:text-xl leading-relaxed">
-        Two shipping products, and a third in development.
+        ReplyPack, our flagship, is live. Right To Stay is free for anyone renting in Ireland.
         This is the standard of work you get inside a Build engagement.
       </p>
     </section>
   </main>
 
-  <!-- righttostay deep section -->
-  <section class="bg-white py-20 px-6 border-y border-slate/10">
+  <!-- ReplyPack deep section (flagship, live) -->
+  <section id="replypack" class="bg-navy py-20 md:py-24 px-6">
+    <div class="max-w-6xl mx-auto grid lg:grid-cols-2 gap-12 items-start">
+      <div>
+        <div class="flex items-center gap-3 mb-4 flex-wrap">
+          <span class="text-xs font-ui font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-teal text-navy">Live now</span>
+          <span class="text-xs font-ui font-bold uppercase tracking-wider text-slate-light">Our flagship product</span>
+        </div>
+        <h2 class="text-5xl md:text-6xl font-bold text-white mb-2 font-serif">ReplyPack</h2>
+        <p class="text-base font-ui text-slate-light mb-2">(replypack.com) by <span class="font-bold tracking-tight text-white">what <span class="text-teal">if</span> now</span></p>
+        <p class="text-xl text-white italic mb-6">Data Subject Access Requests, answered properly.</p>
+
+        <p class="text-slate-light leading-relaxed mb-5">
+          Under GDPR, anyone can ask your organisation for a copy of their personal data. Once they ask, a one-month clock starts. Answering means finding every relevant document, redacting other people's information page by page, writing a proper response letter, and keeping a record that shows you did it right.
+        </p>
+        <p class="text-slate-light leading-relaxed mb-8">
+          ReplyPack carries that load. You upload the documents. AI proposes the redactions. Your team reviews and decides every single one: nothing is redacted, or released, without a human saying so. The deadline clock, the response letter and the audit trail come as part of the job, not as extra jobs.
+        </p>
+
+        <ul class="grid sm:grid-cols-3 gap-3 mb-10">
+          <li class="rounded-xl border border-white/15 bg-white/5 px-4 py-3">
+            <span class="block text-teal font-ui font-bold text-sm mb-1">EU hosted</span>
+            <span class="block text-slate-light text-sm leading-snug">Your documents stay in the EU.</span>
+          </li>
+          <li class="rounded-xl border border-white/15 bg-white/5 px-4 py-3">
+            <span class="block text-teal font-ui font-bold text-sm mb-1">No training</span>
+            <span class="block text-slate-light text-sm leading-snug">Your data never trains an AI model.</span>
+          </li>
+          <li class="rounded-xl border border-white/15 bg-white/5 px-4 py-3">
+            <span class="block text-teal font-ui font-bold text-sm mb-1">No retention</span>
+            <span class="block text-slate-light text-sm leading-snug">Nothing is kept once the job is done.</span>
+          </li>
+        </ul>
+
+        <h3 class="text-sm font-ui font-bold uppercase tracking-widest text-teal mb-3">The problem it solves</h3>
+        <p class="text-slate-light leading-relaxed mb-8">
+          Most organisations handle a subject access request by hand: someone hunts through mailboxes and shared drives, prints everything to PDF, and squints at every page for names that aren't the requester's. It's slow, it's stressful, and it fails in both directions. Miss a redaction and you've disclosed someone else's personal data; miss the deadline and the complaint goes to the regulator. For a small team, one request can eat a week.
+        </p>
+
+        <h3 class="text-sm font-ui font-bold uppercase tracking-widest text-teal mb-3">What it does</h3>
+        <ul class="space-y-3 text-slate-light leading-relaxed mb-8">
+          <li class="flex gap-3"><span class="text-teal flex-shrink-0 mt-1" aria-hidden="true">→</span><span><strong class="text-white">AI proposes, humans decide.</strong> The AI finds the personal data; your team accepts or rejects every proposal. AI-proposed and human-added redactions are labelled separately, on screen and in the export.</span></li>
+          <li class="flex gap-3"><span class="text-teal flex-shrink-0 mt-1" aria-hidden="true">→</span><span><strong class="text-white">True redaction.</strong> Redacted text is removed from the exported files, not hidden under a black box that copy-paste can lift straight off.</span></li>
+          <li class="flex gap-3"><span class="text-teal flex-shrink-0 mt-1" aria-hidden="true">→</span><span><strong class="text-white">The statutory clock, watched.</strong> Deadline tracking from the day the request lands, extensions included, with reminders before dates bite.</span></li>
+          <li class="flex gap-3"><span class="text-teal flex-shrink-0 mt-1" aria-hidden="true">→</span><span><strong class="text-white">A record you can stand over.</strong> Every decision logged, exportable as a redaction log and audit trail alongside the response bundle.</span></li>
+        </ul>
+
+        <h3 class="text-sm font-ui font-bold uppercase tracking-widest text-teal mb-3">Who it's for</h3>
+        <p class="text-slate-light leading-relaxed mb-8">
+          DPO consultancies handling requests for several clients at once, and SMEs where a request lands on top of someone's actual day job. Built in Ireland, for Irish organisations first and the rest of the EU next. If your current process is a mailbox search and a highlighter, ReplyPack is for you.
+        </p>
+
+        <div class="flex flex-wrap gap-3">
+          <a
+            href="https://calendly.com/paul-whatifnow"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 bg-teal text-navy font-ui font-bold px-6 py-3 rounded-full hover:bg-white transition-colors"
+          >
+            Book a walkthrough
+            <span aria-hidden="true">→</span>
+          </a>
+          <a
+            href="mailto:paul@whatifnow.ie?subject=ReplyPack"
+            class="inline-flex items-center gap-2 border border-white/30 text-white font-ui font-bold px-6 py-3 rounded-full hover:bg-white hover:text-navy transition-colors"
+          >
+            Email paul@whatifnow.ie
+          </a>
+        </div>
+        <p class="mt-5 text-sm text-slate-light">
+          <a href="https://www.replypack.com" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 hover:text-white transition-colors">Visit replypack.com</a>
+        </p>
+      </div>
+
+      <!-- Product mock (WIN palette; representation, not a screenshot) -->
+      <div class="lg:sticky lg:top-24">
+        <div class="rounded-2xl overflow-hidden shadow-2xl border border-white/10 bg-white">
+          <div class="bg-navy-light px-5 py-3 flex items-center gap-3">
+            <div class="flex gap-1.5">
+              <span class="w-2.5 h-2.5 rounded-full bg-white/30"></span>
+              <span class="w-2.5 h-2.5 rounded-full bg-white/30"></span>
+              <span class="w-2.5 h-2.5 rounded-full bg-white/30"></span>
+            </div>
+            <span class="font-mono text-[11px] text-white/80 ml-2">replypack.com</span>
+            <span class="ml-auto font-mono text-[10px] text-teal">EU HOSTED</span>
+          </div>
+          <div class="p-6">
+            <div class="flex items-center justify-between mb-4">
+              <span class="font-mono text-[11px] text-navy font-bold">DSAR-2026-014</span>
+              <span class="font-mono text-[10px] text-slate">Day 9 of 31 · due 5 Nov</span>
+            </div>
+            <div class="bg-off-white rounded-lg border border-slate/15 p-4 mb-3">
+              <div class="text-[10px] font-bold uppercase tracking-wider text-slate mb-2">hr-grievance-email.pdf · page 3</div>
+              <p class="text-[13px] text-navy leading-relaxed">
+                I spoke with <span class="bg-navy text-navy rounded-sm px-1 select-none" aria-hidden="true">██████████</span><span class="sr-only">[redacted]</span> on Tuesday and she confirmed the meeting with
+                <span class="bg-navy text-navy rounded-sm px-1 select-none" aria-hidden="true">████████</span><span class="sr-only">[redacted]</span> took place on 14 March.
+              </p>
+            </div>
+            <div class="bg-white rounded-lg border border-slate/15 p-3 mb-3">
+              <div class="flex items-center gap-2 mb-2">
+                <span class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-teal/10 text-teal-dark">AI proposed</span>
+                <span class="font-mono text-[10px] text-slate">Third-party name · 2 instances</span>
+              </div>
+              <div class="flex gap-2">
+                <span class="text-[11px] font-ui font-bold px-3 py-1 rounded-full bg-navy text-white">Accept</span>
+                <span class="text-[11px] font-ui font-bold px-3 py-1 rounded-full border border-slate/30 text-slate">Reject</span>
+              </div>
+            </div>
+            <div class="pt-3 border-t border-dashed border-slate/15 font-mono text-[10px] text-slate text-center tracking-wider">
+              4 DOCUMENTS · 23 PROPOSED · 19 DECIDED · EVERY DECISION LOGGED
+            </div>
+          </div>
+        </div>
+        <p class="text-xs text-slate-light text-center mt-3 font-mono">Sample interaction. SAMPLE.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Right To Stay deep section (free offering) -->
+  <section id="right-to-stay" class="bg-off-white py-20 px-6 border-t border-slate/10">
     <div class="max-w-6xl mx-auto grid lg:grid-cols-2 gap-12 items-start">
       <div>
         <div class="flex items-center gap-3 mb-4">
-          <span class="text-xs font-ui font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-teal/10 text-teal-dark">Live</span>
+          <span class="text-xs font-ui font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-teal/10 text-teal-dark">Free to use</span>
           <span class="text-xs font-ui font-bold uppercase tracking-wider text-slate">For tenants</span>
         </div>
         <h2 class="text-4xl font-bold text-navy mb-1 font-serif">Right To Stay</h2>
-        <p class="text-base font-ui text-slate mb-2">(righttostay.ie — Free to use) — by <span class="font-bold tracking-tight text-navy">what <span class="text-teal">if</span> now</span></p>
+        <p class="text-base font-ui text-slate mb-2">(righttostay.ie) by <span class="font-bold tracking-tight text-navy">what <span class="text-teal">if</span> now</span></p>
         <p class="text-lg text-slate italic mb-6">Know your rights. Use them.</p>
 
         <p class="text-slate leading-relaxed mb-5">
-          A free, plain-language tool for anyone renting in Ireland. You type your question in your own words; the tool surfaces an answer grounded in real Residential Tenancies Board decisions, with the case references attached so you can show your landlord exactly what the Tribunal has said before.
+          Our free offering: a plain-language tool for anyone renting in Ireland. You type your question in your own words; the tool surfaces an answer grounded in real Residential Tenancies Board decisions, with the case references attached so you can show your landlord exactly what the Tribunal has said before.
         </p>
         <p class="text-slate leading-relaxed mb-8">
           Translated into 14 languages because tenant rights aren't useful if they're locked behind a language barrier. Free because charging for them defeats the point.
@@ -69,13 +188,13 @@ import FinalCTA from '../components/FinalCTA.astro';
 
         <h3 class="text-sm font-ui font-bold uppercase tracking-widest text-teal-dark mb-3">The problem we built it for</h3>
         <p class="text-slate leading-relaxed mb-8">
-          The RTB Tribunal publishes every decision it makes. There are 25,000+ of them. They're searchable in theory and unreadable in practice — legalistic, sprawling, scattered across a portal that wasn't designed for renters under stress. Most people don't know their landlord just broke the law because they can't find the decision that says so.
+          The RTB Tribunal publishes every decision it makes. There are 25,000+ of them. They're searchable in theory and unreadable in practice: legalistic, sprawling and scattered across a portal that wasn't designed for renters under stress. Most people don't know their landlord just broke the law because they can't find the decision that says so.
         </p>
 
         <h3 class="text-sm font-ui font-bold uppercase tracking-widest text-teal-dark mb-3">What we built</h3>
         <ul class="space-y-3 text-slate leading-relaxed mb-8">
-          <li class="flex gap-3"><span class="text-teal flex-shrink-0 mt-1" aria-hidden="true">→</span><span><strong class="text-navy">Conversational search</strong> grounded in the corpus. Ask "Can my landlord raise the rent 10% in a year?" — get a plain-English answer with the cases that say so.</span></li>
-          <li class="flex gap-3"><span class="text-teal flex-shrink-0 mt-1" aria-hidden="true">→</span><span><strong class="text-navy">14 languages</strong>, shipped same PR — never English-only. Every page and component lands in all locales together.</span></li>
+          <li class="flex gap-3"><span class="text-teal flex-shrink-0 mt-1" aria-hidden="true">→</span><span><strong class="text-navy">Conversational search</strong> grounded in the corpus. Ask "Can my landlord raise the rent 10% in a year?" and get a plain-English answer with the cases that say so.</span></li>
+          <li class="flex gap-3"><span class="text-teal flex-shrink-0 mt-1" aria-hidden="true">→</span><span><strong class="text-navy">14 languages</strong>, shipped together, never English-only. Every page and component lands in all locales together.</span></li>
           <li class="flex gap-3"><span class="text-teal flex-shrink-0 mt-1" aria-hidden="true">→</span><span><strong class="text-navy">Monthly free reports</strong> turning the same corpus into business-readable insights (which sections of the Act are most-disputed, win rates by case type, regional patterns).</span></li>
           <li class="flex gap-3"><span class="text-teal flex-shrink-0 mt-1" aria-hidden="true">→</span><span><strong class="text-navy">GDPR-clean by design</strong>: no tracking pixels, no analytics cookies, no personal data collected beyond what a user voluntarily types in.</span></li>
         </ul>
@@ -123,7 +242,7 @@ import FinalCTA from '../components/FinalCTA.astro';
             <div class="bg-white rounded-lg border border-[#1a2744]/15 p-4">
               <div class="text-[10px] font-bold uppercase tracking-wider text-[#e8554a] mb-2">Plain-English answer</div>
               <p class="text-sm text-[#1a2744] leading-relaxed mb-3">
-                In a Rent Pressure Zone, no. Rent reviews are capped — currently at 2% per year or inflation, whichever is lower. Outside an RPZ, increases must still be reasonable and properly notified.
+                In a Rent Pressure Zone, no. Rent reviews are capped, currently at 2% per year or inflation, whichever is lower. Outside an RPZ, increases must still be reasonable and properly notified.
               </p>
               <div class="text-[10px] font-mono text-[#1a2744]/60 border-t border-[#1a2744]/10 pt-2">
                 References: <strong class="text-[#1a2744]">TR0224-005678</strong>, <strong class="text-[#1a2744]">TR0123-009912</strong>, +14 related decisions
@@ -136,215 +255,12 @@ import FinalCTA from '../components/FinalCTA.astro';
     </div>
   </section>
 
-  <!-- Stare deep section -->
-  <section id="stare" class="bg-off-white py-20 px-6">
-    <div class="max-w-6xl mx-auto grid lg:grid-cols-2 gap-12 items-start">
-      <!-- Product mock -->
-      <div class="lg:sticky lg:top-24 order-2 lg:order-1">
-        <div class="rounded-2xl overflow-hidden shadow-2xl border border-slate/15 bg-white">
-          <div class="bg-navy px-5 py-3 flex items-center gap-3">
-            <div class="flex gap-1.5">
-              <span class="w-2.5 h-2.5 rounded-full bg-white/30"></span>
-              <span class="w-2.5 h-2.5 rounded-full bg-white/30"></span>
-              <span class="w-2.5 h-2.5 rounded-full bg-white/30"></span>
-            </div>
-            <span class="font-mono text-[11px] text-white/80 ml-2">stare.law</span>
-            <span class="ml-auto font-mono text-[10px] text-teal">v2 · MCP-ready</span>
-          </div>
-          <div class="p-6">
-            <div class="bg-off-white rounded-lg border border-slate/15 px-4 py-3 mb-4 flex items-center gap-3">
-              <svg class="w-4 h-4 text-slate flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                <path stroke-linecap="round" stroke-linejoin="round" d="m21 21-4.34-4.34m0 0A7.5 7.5 0 1 0 6.04 6.04a7.5 7.5 0 0 0 10.62 10.62Z"/>
-              </svg>
-              <span class="text-sm text-navy">rent pressure zone · 10% increase · validity</span>
-              <span class="ml-auto font-mono text-[10px] text-slate">17 results</span>
-            </div>
-            <div class="space-y-2">
-              <div class="bg-off-white rounded-lg border border-slate/15 p-3">
-                <div class="flex items-center gap-2 mb-1">
-                  <span class="font-mono text-[10px] text-teal-dark font-bold">TR0224-005678</span>
-                  <span class="font-mono text-[10px] text-slate">· 2024 · upheld</span>
-                </div>
-                <p class="text-[13px] text-navy leading-snug mb-2">Section 19(4) breach where RPZ cap exceeded; €4,200 redress ordered. Landlord argued substantial change exemption; rejected on evidence.</p>
-                <div class="flex items-center gap-3 text-[10px] font-mono text-slate">
-                  <span>RPZ · §19(4)</span>
-                  <span>·</span>
-                  <span>Dublin 8</span>
-                </div>
-              </div>
-              <div class="bg-off-white rounded-lg border border-slate/15 p-3">
-                <div class="flex items-center gap-2 mb-1">
-                  <span class="font-mono text-[10px] text-teal-dark font-bold">TR0123-009912</span>
-                  <span class="font-mono text-[10px] text-slate">· 2023 · upheld</span>
-                </div>
-                <p class="text-[13px] text-navy leading-snug mb-2">10.4% increase outside RPZ cap; landlord ordered to refund overcharge. Notice period also defective under §22.</p>
-                <div class="flex items-center gap-3 text-[10px] font-mono text-slate">
-                  <span>Non-RPZ · §22</span>
-                  <span>·</span>
-                  <span>Galway</span>
-                </div>
-              </div>
-            </div>
-            <div class="mt-3 pt-3 border-t border-dashed border-slate/15 font-mono text-[10px] text-slate text-center tracking-wider">
-              25,118 DECISIONS · VECTOR + KEYWORD · MCP
-            </div>
-          </div>
-        </div>
-        <p class="text-xs text-slate text-center mt-3 font-mono">Sample search result. SAMPLE.</p>
-      </div>
-
-      <div class="order-1 lg:order-2">
-        <div class="flex items-center gap-3 mb-4">
-          <span class="text-xs font-ui font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-amber/15 text-amber-dark">Early access</span>
-          <span class="text-xs font-ui font-bold uppercase tracking-wider text-slate">For lawyers + compliance teams</span>
-        </div>
-        <h2 class="text-4xl font-bold text-navy mb-2 font-serif">Stare</h2>
-        <p class="text-lg text-slate italic mb-6">Precedent intelligence for Irish housing law.</p>
-
-        <p class="text-slate leading-relaxed mb-5">
-          The same 25,000-decision RTB corpus that powers righttostay — re-shaped for the people who bill by the hour. Stare is for solicitors doing housing work, in-house counsel at letting agencies and councils, and compliance teams who need to know how the Tribunal has actually been deciding cases, not how the Act reads on paper.
-        </p>
-        <p class="text-slate leading-relaxed mb-8">
-          Vector search plus keyword filters. Citations every time. And it speaks MCP — so it plugs straight into the AI assistants your firm is already paying for, without exporting anything to a third-party LLM.
-        </p>
-
-        <h3 class="text-sm font-ui font-bold uppercase tracking-widest text-teal-dark mb-3">The problem we built it for</h3>
-        <p class="text-slate leading-relaxed mb-8">
-          Irish housing law has roughly two minutes of statute and twenty years of Tribunal decisions deciding what that statute means in practice. Junior solicitors spend hours reading PDFs from the RTB portal to find three citations. Partners pay them for it. Compliance teams skip the exercise entirely and hope.
-        </p>
-
-        <h3 class="text-sm font-ui font-bold uppercase tracking-widest text-teal-dark mb-3">What we built</h3>
-        <ul class="space-y-3 text-slate leading-relaxed mb-8">
-          <li class="flex gap-3"><span class="text-teal flex-shrink-0 mt-1" aria-hidden="true">→</span><span><strong class="text-navy">25,118 decisions indexed</strong> — every public RTB Tribunal decision, refreshed weekly, with vector embeddings and keyword filters.</span></li>
-          <li class="flex gap-3"><span class="text-teal flex-shrink-0 mt-1" aria-hidden="true">→</span><span><strong class="text-navy">MCP-native</strong> — exposed as a tool surface to Claude, Copilot, and any other assistant your firm uses. Citations come back as part of the response.</span></li>
-          <li class="flex gap-3"><span class="text-teal flex-shrink-0 mt-1" aria-hidden="true">→</span><span><strong class="text-navy">Anonymised at ingest</strong> — party names redacted before vectors are built. Compliance with publication norms is part of the pipeline, not an afterthought.</span></li>
-          <li class="flex gap-3"><span class="text-teal flex-shrink-0 mt-1" aria-hidden="true">→</span><span><strong class="text-navy">Audit trail by design</strong> — every search and citation logged for malpractice-defence purposes.</span></li>
-        </ul>
-
-        <div class="flex flex-wrap gap-3">
-          <a
-            href="/stare-demo"
-            class="inline-flex items-center gap-2 bg-teal text-navy font-ui font-bold px-6 py-3 rounded-full hover:bg-teal-dark hover:text-white transition-colors"
-          >
-            Try the Precedent Explorer
-            <span aria-hidden="true">→</span>
-          </a>
-          <a
-            href="/contact?subject=Stare+early+access"
-            class="inline-flex items-center gap-2 bg-navy text-white font-ui font-bold px-6 py-3 rounded-full hover:bg-navy-light transition-colors"
-          >
-            Request early access
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ReplyPack deep section (in development) -->
-  <section id="replypack" class="bg-white py-20 px-6 border-t border-slate/10">
-    <div class="max-w-6xl mx-auto grid lg:grid-cols-2 gap-12 items-start">
-      <div>
-        <div class="flex items-center gap-3 mb-4 flex-wrap">
-          <span class="text-xs font-ui font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-slate/10 text-slate">In development</span>
-          <span class="text-xs font-ui font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-amber/15 text-amber-dark">Launching Q4 2026</span>
-          <span class="text-xs font-ui font-bold uppercase tracking-wider text-slate">For the teams who answer data requests</span>
-        </div>
-        <h2 class="text-4xl font-bold text-navy mb-1 font-serif">ReplyPack</h2>
-        <p class="text-base font-ui text-slate mb-2">by <span class="font-bold tracking-tight text-navy">what <span class="text-teal">if</span> now</span></p>
-        <p class="text-lg text-slate italic mb-6">Subject access requests, answered properly.</p>
-
-        <p class="text-slate leading-relaxed mb-5">
-          Under GDPR, anyone can ask your organisation for a copy of their personal data — and once they ask, a one-month clock starts. Answering means finding every relevant document, redacting other people's information page by page, writing a proper response letter, and keeping a record that shows you did it right.
-        </p>
-        <p class="text-slate leading-relaxed mb-8">
-          ReplyPack is the tool we're building to carry that load. You upload the documents. AI proposes the redactions. Your team reviews and decides every single one — nothing is redacted, or released, without a human saying so. The deadline clock, the response letter, and the audit trail come as part of the job, not as extra jobs.
-        </p>
-
-        <h3 class="text-sm font-ui font-bold uppercase tracking-widest text-teal-dark mb-3">The problem it will solve</h3>
-        <p class="text-slate leading-relaxed mb-8">
-          Most organisations handle a subject access request by hand: someone hunts through mailboxes and shared drives, prints everything to PDF, and squints at every page for names that aren't the requester's. It's slow, it's stressful, and it fails in both directions — miss a redaction and you've disclosed someone else's personal data; miss the deadline and the complaint goes to the regulator. For a small team, one request can eat a week.
-        </p>
-
-        <h3 class="text-sm font-ui font-bold uppercase tracking-widest text-teal-dark mb-3">What it will do</h3>
-        <ul class="space-y-3 text-slate leading-relaxed mb-8">
-          <li class="flex gap-3"><span class="text-teal flex-shrink-0 mt-1" aria-hidden="true">→</span><span><strong class="text-navy">AI proposes, humans decide</strong> — the AI finds the personal data; your team accepts or rejects every proposal. AI-proposed and human-added redactions are labelled separately, on screen and in the export.</span></li>
-          <li class="flex gap-3"><span class="text-teal flex-shrink-0 mt-1" aria-hidden="true">→</span><span><strong class="text-navy">True redaction</strong> — redacted text is removed from the exported files, not hidden under a black box that copy-paste can lift straight off.</span></li>
-          <li class="flex gap-3"><span class="text-teal flex-shrink-0 mt-1" aria-hidden="true">→</span><span><strong class="text-navy">The statutory clock, watched</strong> — deadline tracking from the day the request lands, extensions included, with reminders before dates bite.</span></li>
-          <li class="flex gap-3"><span class="text-teal flex-shrink-0 mt-1" aria-hidden="true">→</span><span><strong class="text-navy">A record you can stand over</strong> — every decision logged, exportable as a redaction log and audit trail alongside the response bundle.</span></li>
-        </ul>
-
-        <h3 class="text-sm font-ui font-bold uppercase tracking-widest text-teal-dark mb-3">Who it's for</h3>
-        <p class="text-slate leading-relaxed mb-8">
-          The teams where a request lands on top of someone's actual day job. Charities, SMEs, schools, sports clubs, letting agencies, and public and semi-state bodies — plus the DPOs and data protection leads who look after several organisations at once. If your current process is a mailbox search and a highlighter, ReplyPack is being built for you.
-        </p>
-
-        <div class="flex flex-wrap gap-3">
-          <a
-            href="/contact?subject=ReplyPack+launch+updates"
-            class="inline-flex items-center gap-2 bg-teal text-navy font-ui font-bold px-6 py-3 rounded-full hover:bg-teal-dark hover:text-white transition-colors"
-          >
-            Get launch updates
-            <span aria-hidden="true">→</span>
-          </a>
-          <a
-            href="/contact?subject=ReplyPack+pilot"
-            class="inline-flex items-center gap-2 bg-navy text-white font-ui font-bold px-6 py-3 rounded-full hover:bg-navy-light transition-colors"
-          >
-            Talk to us about piloting it
-          </a>
-        </div>
-      </div>
-
-      <!-- Product mock (WIN palette; concept preview, not a screenshot) -->
-      <div class="lg:sticky lg:top-24">
-        <div class="rounded-2xl overflow-hidden shadow-2xl border border-slate/15 bg-white">
-          <div class="bg-navy px-5 py-3 flex items-center gap-3">
-            <div class="flex gap-1.5">
-              <span class="w-2.5 h-2.5 rounded-full bg-white/30"></span>
-              <span class="w-2.5 h-2.5 rounded-full bg-white/30"></span>
-              <span class="w-2.5 h-2.5 rounded-full bg-white/30"></span>
-            </div>
-            <span class="font-mono text-[11px] text-white/80 ml-2">replypack.com</span>
-            <span class="ml-auto font-mono text-[10px] text-amber">IN DEVELOPMENT</span>
-          </div>
-          <div class="p-6">
-            <div class="flex items-center justify-between mb-4">
-              <span class="font-mono text-[11px] text-navy font-bold">SAR-2026-014</span>
-              <span class="font-mono text-[10px] text-slate">Day 9 of 31 · due 5 Nov</span>
-            </div>
-            <div class="bg-off-white rounded-lg border border-slate/15 p-4 mb-3">
-              <div class="text-[10px] font-bold uppercase tracking-wider text-slate mb-2">hr-grievance-email.pdf · page 3</div>
-              <p class="text-[13px] text-navy leading-relaxed">
-                I spoke with <span class="bg-navy text-navy rounded-sm px-1 select-none" aria-hidden="true">██████████</span><span class="sr-only">[redacted]</span> on Tuesday and she confirmed the meeting with
-                <span class="bg-navy text-navy rounded-sm px-1 select-none" aria-hidden="true">████████</span><span class="sr-only">[redacted]</span> took place on 14 March.
-              </p>
-            </div>
-            <div class="bg-white rounded-lg border border-slate/15 p-3 mb-3">
-              <div class="flex items-center gap-2 mb-2">
-                <span class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-teal/10 text-teal-dark">AI proposed</span>
-                <span class="font-mono text-[10px] text-slate">Third-party name · 2 instances</span>
-              </div>
-              <div class="flex gap-2">
-                <span class="text-[11px] font-ui font-bold px-3 py-1 rounded-full bg-navy text-white">Accept</span>
-                <span class="text-[11px] font-ui font-bold px-3 py-1 rounded-full border border-slate/30 text-slate">Reject</span>
-              </div>
-            </div>
-            <div class="pt-3 border-t border-dashed border-slate/15 font-mono text-[10px] text-slate text-center tracking-wider">
-              4 DOCUMENTS · 23 PROPOSED · 19 DECIDED · EVERY DECISION LOGGED
-            </div>
-          </div>
-        </div>
-        <p class="text-xs text-slate text-center mt-3 font-mono">Concept preview. In development. SAMPLE.</p>
-      </div>
-    </div>
-  </section>
-
   <!-- Bridge -->
-  <section class="bg-off-white py-16 px-6 border-t border-slate/10">
+  <section class="bg-white py-16 px-6 border-t border-slate/10">
     <div class="max-w-3xl mx-auto text-center">
       <p class="text-slate text-lg leading-relaxed">
-        Two products shipping. A third in development.<br />
-        We build because we use it ourselves — the consulting work and the products feed each other.
+        One flagship product. One free tool.<br />
+        We build because we use it ourselves: the consulting work and the products feed each other.
       </p>
     </div>
   </section>
